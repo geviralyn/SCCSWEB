@@ -20,10 +20,7 @@
         <header>
             <nav class="bg-white border-gray-200 px-4 lg:px-6 py-2.5 ms-20 me-20">
                 <div class="flex flex-wrap justify-between items-center mx-auto max-screen-xl">
-                    <a href="https://flowbite.com" class="flex items-center">
-                        <img src="https://flowbite.com/docs/images/logo.svg" class="mr-3 h-6 sm:h-9" alt="Flowbite Logo" />
-                        <span class="self-center text-xl font-semibold whitespace-nowrap text-gray-800">Flowbite</span>
-                    </a>
+                 
                     <div class="flex items-center lg:order-2">
                         <button type="button" class="text-gray-800 hover:bg-gray-100 focus:ring-4 focus:ring-gray-300 font-medium rounded-lg text-sm px-4 lg:px-5 py-2 lg:py-2.5 mr-2" data-modal-target="loginModal" data-modal-toggle="loginModal">
                             Log in
